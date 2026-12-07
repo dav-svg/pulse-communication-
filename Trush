@@ -1,3 +1,0 @@
-git rm .github/setup-flutter.yml
-git commit -m "Remove setup-flutter workflow"
-git push
